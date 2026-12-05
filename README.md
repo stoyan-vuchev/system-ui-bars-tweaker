@@ -1,7 +1,7 @@
 ![](./docs/header.png)
 
 [![](https://jitpack.io/v/stoyan-vuchev/system-ui-bars-tweaker.svg)](https://jitpack.io/#stoyan-vuchev/system-ui-bars-tweaker)
-[![API](https://img.shields.io/badge/API-23%2B-brightgreen.svg?style=flat)](https://android-arsenal.com/api?level=23)
+[![API](https://img.shields.io/badge/API-24%2B-brightgreen.svg?style=flat)](https://android-arsenal.com/api?level=23)
 [![Last Commit](https://img.shields.io/github/last-commit/stoyan-vuchev/system-ui-bars-tweaker.svg?style=flat&logo=github&logoColor=white)](https://github.com/stoyan-vuchev/system-ui-bars-tweaker/commits/master)
 [![Issues](https://img.shields.io/github/issues-raw/stoyan-vuchev/system-ui-bars-tweaker.svg?style=flat&logo=github&logoColor=white)](https://github.com/stoyan-vuchev/system-ui-bars-tweaker/issues)
 
@@ -13,7 +13,6 @@
 * [Introduction](#introduction)
 * [Usage](#usage)
 * [Gradle Kotlin DSL Setup](#gradle-kotlin-dsl-setup)
-* [Gradle Groovy Setup](#gradle-groovy-setup)
 * [Notice](#notice)
 * [License](#license)
 * [Contact](#contact)
@@ -199,40 +198,6 @@ implementation(libs.systemUIBarsTweaker)
 
 <br/>
 
-## Gradle Groovy Setup
-
-#### Step 1
-
-* Add the Jitpack maven repository inside the `dependencyResolutionManagement` block of the  `settings.gradle` file if
-  you don't have it already.
-
-```groovy
-dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
-    repositories {
-        google()
-        mavenCentral()
-        maven { url 'https://jitpack.io' } // this one
-    }
-}
-```
-
-#### Step 2
-
-* Add the dependency in your module `build.gradle` file.
-* Latest
-  version: [![](https://jitpack.io/v/stoyan-vuchev/system-ui-bars-tweaker.svg)](https://jitpack.io/#stoyan-vuchev/system-ui-bars-tweaker)
-
-```groovy
-implementation 'com.github.stoyan-vuchev:system-ui-bars-tweaker:<version>'
-```
-
-#### Step 3
-
-* ### Sync and rebuild the project. ✅
-
-<br/>
-
 ## Notice
 
 This project includes software components that are subject to the Apache License, Version 2.0.
@@ -257,4 +222,4 @@ This project is open source and licensed under the [Apache License, Version 2.0]
 
 Created by [@stoyan-vuchev](https://github.com/stoyan-vuchev/)
 <br/>
-E-mail - [contact.stoyan.vuchev@gmail.com](mailto://contact.stoyan.vuchev@gmail.com)
+E-mail - [contact@stoyanvuchev.com](mailto://contact@stoyanvuchev.com)
