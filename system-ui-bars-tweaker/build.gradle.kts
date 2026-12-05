@@ -9,10 +9,14 @@ plugins {
 android {
 
     namespace = "com.stoyanvuchev.systemuibarstweaker"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
-        minSdk = 23
+        minSdk = 24
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         consumerProguardFiles("consumer-rules.pro")
     }
@@ -49,7 +53,7 @@ afterEvaluate {
 
                 groupId = "com.github.stoyan-vuchev"
                 artifactId = "system-ui-bars-tweaker"
-                version = "1.4.0"
+                version = "1.5.0"
 
                 afterEvaluate {
                     from(components["release"])
